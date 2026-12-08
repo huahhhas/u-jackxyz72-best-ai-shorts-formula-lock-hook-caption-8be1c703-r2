@@ -1,0 +1,1 @@
+HOOK 0-2s: 06:00+$41: 'I slept, my AI traded. One trade nearly broke it.' CAPS: 2-word bold low, green $/red=risk. MAP: 4s 02:00 buy 10s 03:30 sell 16s re-hook 'froze' 22s 05:00 bug 27s pays; fix it tomorrow. TOOLS: Claude+11Labs+CapCut 9:16. SERIES: same hook+caps+map daily.
